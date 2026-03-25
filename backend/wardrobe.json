@@ -1,0 +1,146 @@
+[
+  {
+    "id": 2,
+    "file": "White T-shirt.jpeg",
+    "label": "White t-shirt",
+    "category": "top"
+  },
+  {
+    "id": 3,
+    "file": "Black Polo Shirt.jpeg",
+    "label": "Black polo t-shirt",
+    "category": "top"
+  },
+  {
+    "id": 5,
+    "file": "images (1).jpeg",
+    "label": "Red flannel shirt",
+    "category": "top"
+  },
+  {
+    "id": 6,
+    "file": "stripe.jpeg",
+    "label": "Striped casual shirt",
+    "category": "top"
+  },
+  {
+    "id": 7,
+    "file": "Black Jacket.jpeg",
+    "label": "Black leather jacket",
+    "category": "top"
+  },
+  {
+    "id": 9,
+    "file": "Yellow summer t shirt.jpeg",
+    "label": "Yellow summer t-shirt",
+    "category": "top"
+  },
+  {
+    "id": 10,
+    "file": "Brown blazer.jpeg",
+    "label": "Brown blazer",
+    "category": "top"
+  },
+  {
+    "id": 14,
+    "file": "Khaki formal Pant.jpeg",
+    "label": "Khaki trousers",
+    "category": "bottom"
+  },
+  {
+    "id": 15,
+    "file": "white shorts.jpeg",
+    "label": "White shorts",
+    "category": "bottom"
+  },
+  {
+    "id": 18,
+    "file": "Beige.jpeg",
+    "label": "Beige linen pants",
+    "category": "bottom"
+  },
+  {
+    "id": 19,
+    "file": "Denim shorts.jpeg",
+    "label": "Denim shorts",
+    "category": "bottom"
+  },
+  {
+    "id": 20,
+    "file": "images.jpg",
+    "label": "Formal black trousers",
+    "category": "bottom"
+  },
+  {
+    "id": 21,
+    "file": "8855b1da87f4.png",
+    "label": "Black Plain t-shirt With Short Sleeves",
+    "category": "top"
+  },
+  {
+    "id": 22,
+    "file": "3b819450b474.png",
+    "label": "Red Casual Shirt With Buttons",
+    "category": "top"
+  },
+  {
+    "id": 24,
+    "file": "038c49381672.png",
+    "label": "Blue Long Sleeve t-shirt",
+    "category": "top"
+  },
+  {
+    "id": 25,
+    "file": "0ad673b94c63.jpeg",
+    "label": "Black Sleeveless t-shirt",
+    "category": "top"
+  },
+  {
+    "id": 26,
+    "file": "51e2f537802a.png",
+    "label": "Green Polo t-shirt With Short Sleeves And Collar",
+    "category": "top"
+  },
+  {
+    "id": 28,
+    "file": "06e9bb0d1596.jpeg",
+    "label": "Brown Chinos Slim Fit Pants",
+    "category": "bottom"
+  },
+  {
+    "id": 30,
+    "file": "ecaf428b7bf7.jpg",
+    "label": "Blue Chinos Slim Fit Pants",
+    "category": "bottom"
+  },
+  {
+    "id": 31,
+    "file": "ce9ffd201413.jpg",
+    "label": "Black Denim Jeans Pants",
+    "category": "bottom"
+  },
+  {
+    "id": 32,
+    "file": "e28e13ac0330.jpg",
+    "label": "Black Long Sleeve T-Shirt",
+    "category": "top"
+  },
+  {
+    "id": 33,
+    "file": "b0d71469ab71.jpg",
+    "label": "Red Plain T-Shirt With Short Sleeves",
+    "category": "top"
+  },
+  {
+    "id": 34,
+    "file": "77930971202c.jpeg",
+    "label": "Light Blue Denim Jacket",
+    "category": "top"
+  },
+  {
+    "id": 35,
+    "file": "2b8fe3a4ae32.png",
+    "label": "Light Blue Casual Shirt With Buttons",
+    "category": "top"
+  }
+]

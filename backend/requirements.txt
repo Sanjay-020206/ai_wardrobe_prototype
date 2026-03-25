@@ -1,0 +1,7 @@
+flask
+flask-cors
+python-dotenv
+transformers>=4.0.0
+torch
+Pillow
+requests
